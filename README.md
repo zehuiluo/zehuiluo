@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi, I'm Zehui Luo 👋
 
-<!--
-**zehuiluo/zehuiluo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a graduate student in Applied Data Science at the University of Chicago.
 
-Here are some ideas to get you started:
+## About Me
+- Background in Economics and Data Science (UNC Chapel Hill)
+- Interested in Data Analytics, Business Analytics, and AI Products
+- Experience in investment banking, asset management, and data-driven projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Skills
+- Python, SQL, R
+- Machine Learning, Data Analysis
+- Tableau, Excel
+- PySpark, Data Engineering basics
+
+## Projects
+- Yelp Business Opportunity Analysis
+- Time Series Forecasting
+- Machine Learning Segmentation & Outlier Detection
+- GenAI / RAG Chatbot Project
+
+## Currently
+- Looking for internships in Data Analyst / Business Analyst / Product roles
